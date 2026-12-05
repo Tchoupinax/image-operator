@@ -465,28 +465,6 @@
   resolved "https://registry.yarnpkg.com/@dxup/unimport/-/unimport-0.1.2.tgz#a08e4039efe41c50d9c36fbb39d9976b88eefa68"
   integrity sha512-/B8YJGPzaYq1NbsQmwgP8EZqg40NpTw4ZB3suuI0TplbxKHeK94jeaawLmVhCv+YwUnOpiWEz9U6SeThku/8JQ==
 
-"@emnapi/core@2.0.0-beta.2":
-  version "2.0.0-beta.2"
-  resolved "https://registry.yarnpkg.com/@emnapi/core/-/core-2.0.0-beta.2.tgz#ff0e7979b1c52afc59df7ebc792adc821f8f74d7"
-  integrity sha512-MzCVoWtcg4Pm2B3je5mMvYMvj3MmBKw+fU7vbsJc9/iT8ip6/eYIHo/Dsm/mr+wsHB6SEyJDuxB09Yy6r/8+4A==
-  dependencies:
-    "@emnapi/wasi-threads" "2.2.0"
-    tslib "^2.4.0"
-
-"@emnapi/runtime@2.0.0-beta.2":
-  version "2.0.0-beta.2"
-  resolved "https://registry.yarnpkg.com/@emnapi/runtime/-/runtime-2.0.0-beta.2.tgz#5281b94a0adb66f81a202f673b207fd788118272"
-  integrity sha512-JcrSPzPvZuNZvJqPTF9Fw25LbOJ8avzFVlaf2grmH4Cku0oGP47tRgqPZadcfj3YoZMHkFVnCYFbQM8I+i5QEw==
-  dependencies:
-    tslib "^2.4.0"
-
-"@emnapi/wasi-threads@2.2.0":
-  version "2.2.0"
-  resolved "https://registry.yarnpkg.com/@emnapi/wasi-threads/-/wasi-threads-2.2.0.tgz#7cfa71b2466ce84297ed733d46c543b35741c067"
-  integrity sha512-JP7OYH38Q7+pyTAe14raZHLQIK7BDKbdwji+Xi3pcd/6QkJYQH3SX4wu6EplGrGJWRepoNzedfm0G3B9Z4e9Rw==
-  dependencies:
-    tslib "^2.4.0"
-
 "@envelop/core@^6.0.1":
   version "6.0.1"
   resolved "https://registry.yarnpkg.com/@envelop/core/-/core-6.0.1.tgz#9d3c29071f9d49f8b9fa2a7c98eec5d0ce5aa143"
@@ -862,18 +840,7 @@
     auto-bind "~4.0.0"
     tslib "^2.8.1"
 
-"@graphql-codegen/typescript-operations@7.0.2":
-  version "7.0.2"
-  resolved "https://registry.yarnpkg.com/@graphql-codegen/typescript-operations/-/typescript-operations-7.0.2.tgz#409522e89f992d60067457dd0d7fc63c14e7969a"
-  integrity sha512-CRzhX6pa6Wwc0qhYKFroqvjxxKxSVZJO6OJTmvwu/ZwJZ92q49eVjgv9GE7U7/sUMWDt/P3TbMOXddveqWAEpQ==
-  dependencies:
-    "@graphql-codegen/plugin-helpers" "^8.0.0"
-    "@graphql-codegen/schema-ast" "^7.0.0"
-    "@graphql-codegen/visitor-plugin-common" "^8.0.2"
-    auto-bind "^5.0.0"
-    tslib "^2.8.0"
-
-"@graphql-codegen/typescript-operations@^7.0.3":
+"@graphql-codegen/typescript-operations@7.0.3", "@graphql-codegen/typescript-operations@^7.0.3":
   version "7.0.3"
   resolved "https://registry.yarnpkg.com/@graphql-codegen/typescript-operations/-/typescript-operations-7.0.3.tgz#c5fe31ee1ee7ffb01cd28d037e7cd1d6a938f8a5"
   integrity sha512-V7q39rKqDCtfijBOJCEu64T4yX+OhTDzUUkRehv0TYYrfZnoiFs+B/qYM1qG1ciyG7cxHmpk8C/o/ygAr3TZEw==
@@ -895,7 +862,7 @@
     auto-bind "^5.0.0"
     tslib "~2.8.0"
 
-"@graphql-codegen/visitor-plugin-common@^8.0.0", "@graphql-codegen/visitor-plugin-common@^8.0.1", "@graphql-codegen/visitor-plugin-common@^8.0.2", "@graphql-codegen/visitor-plugin-common@^8.0.3":
+"@graphql-codegen/visitor-plugin-common@^8.0.0", "@graphql-codegen/visitor-plugin-common@^8.0.1", "@graphql-codegen/visitor-plugin-common@^8.0.3":
   version "8.0.3"
   resolved "https://registry.yarnpkg.com/@graphql-codegen/visitor-plugin-common/-/visitor-plugin-common-8.0.3.tgz#f196c4ecf4b145027a98dc57ef4388345c3ada01"
   integrity sha512-mSZcWdWoLrelb4NsBANHGYl9MpI8KNLyP9Lrhjr4gyMAd2pDA0/0sJcFbndJ+RJOs+Cj1j/5Vi96hjW8AXF7CQ==
@@ -1442,13 +1409,6 @@
     "@modelcontextprotocol/core" "2.4.0"
     zod "^4.2.0"
 
-"@napi-rs/wasm-runtime@1.2.6":
-  version "1.2.6"
-  resolved "https://registry.yarnpkg.com/@napi-rs/wasm-runtime/-/wasm-runtime-1.2.6.tgz#bc856c4ab60cd9c6c8e4432b5d6f50ceba0ca8f4"
-  integrity sha512-mRyDmEw9/fCDXCGfL1sbgIw/GUK0PVxRW4YwgPN61F3LQ+fSyoBFarJVzgGyhF6kRzEQZ0FejDqm4WLXSeqQmw==
-  dependencies:
-    "@tybys/wasm-util" "^0.10.3"
-
 "@nodelib/fs.scandir@2.1.5":
   version "2.1.5"
   resolved "https://registry.yarnpkg.com/@nodelib/fs.scandir/-/fs.scandir-2.1.5.tgz#7619c2eb21b25483f6d167548b4cfd5a7488c3d5"
@@ -1470,7 +1430,7 @@
     "@nodelib/fs.scandir" "2.1.5"
     fastq "^1.6.0"
 
-"@nuxt/cli@^4.1.0":
+"@nuxt/cli@^4.1.1":
   version "4.1.1"
   resolved "https://registry.yarnpkg.com/@nuxt/cli/-/cli-4.1.1.tgz#8f6f1ea5102fa7254f9aa02b554dcf476e1654fe"
   integrity sha512-QHFVeBB4XDpyHrAXYirSHH4++m1+T6Cg5jFCavGIXEdXnDZZ8rOmw+drF7lqhgoQLKIuRVf0awQfHmxN4Eth3w==
@@ -1512,7 +1472,7 @@
     "@nuxt/kit" "^4.6.1"
     execa "^8.0.1"
 
-"@nuxt/devtools-onboard@^4.2.0":
+"@nuxt/devtools-onboard@^4.2.2":
   version "4.3.0"
   resolved "https://registry.yarnpkg.com/@nuxt/devtools-onboard/-/devtools-onboard-4.3.0.tgz#38897b51cb3f6ea929506fee3e0d61e7716a062f"
   integrity sha512-xKXiavrlvrVMRwl9ZQRLsMwOijO9F/h5s1pn66/Mgq7tDHSXGVS4TcmBg9Q9vy2iEr2b+5rTI+LwSyDb9nek5Q==
@@ -1574,17 +1534,17 @@
     pathe "^2.0.3"
     unimport "^6.4.0"
 
-"@nuxt/kit@4.7.0":
-  version "4.7.0"
-  resolved "https://registry.yarnpkg.com/@nuxt/kit/-/kit-4.7.0.tgz#2985d50d20f52d80f555c0d573a236bc90576186"
-  integrity sha512-78NsjcazI8PQPE0H8+mx+0c4Wm1GlvM5Oxj60sCHil0TUjTMjqRVMoORgJLPyPulMhD2Ih1rEZh5TEvXkytdLA==
+"@nuxt/kit@4.7.1", "@nuxt/kit@^4.5.1", "@nuxt/kit@^4.6.1", "@nuxt/kit@^4.6.4":
+  version "4.7.1"
+  resolved "https://registry.yarnpkg.com/@nuxt/kit/-/kit-4.7.1.tgz#be9dde239e9750e8004996817b822a22a1003668"
+  integrity sha512-Eiph7XezuOxO9aCPAkD0sSYqgRI66EKWcXXmeDg2+fni5xc5lVK6WMtVo1FbVnvzp60hyTwcYBkahqoecTpy6Q==
   dependencies:
     consola "^3.4.2"
     defu "^6.1.7"
     destr "^2.0.5"
     errx "^0.2.2"
     exsolve "^1.2.0"
-    ignore "^7.0.16"
+    ignore "^7.0.17"
     klona "^2.0.6"
     microdiff "^1.6.0"
     nostics "^1.4.0"
@@ -1594,9 +1554,10 @@
     rou3 "^1.0.0"
     scule "^1.3.0"
     std-env "^4.3.0"
-    tinyexec "^1.3.1"
+    tinyexec "^1.4.0"
     tinyglobby "^0.2.17"
     unctx "^3.0.1"
+    unrouting "^0.3.3"
     verkit "^0.5.0"
 
 "@nuxt/kit@^3.16.0":
@@ -1626,50 +1587,24 @@
     unctx "^2.5.0"
     untyped "^2.0.0"
 
-"@nuxt/kit@^4.5.1", "@nuxt/kit@^4.6.1", "@nuxt/kit@^4.6.4":
+"@nuxt/nitro-server@4.7.1":
   version "4.7.1"
-  resolved "https://registry.yarnpkg.com/@nuxt/kit/-/kit-4.7.1.tgz#be9dde239e9750e8004996817b822a22a1003668"
-  integrity sha512-Eiph7XezuOxO9aCPAkD0sSYqgRI66EKWcXXmeDg2+fni5xc5lVK6WMtVo1FbVnvzp60hyTwcYBkahqoecTpy6Q==
+  resolved "https://registry.yarnpkg.com/@nuxt/nitro-server/-/nitro-server-4.7.1.tgz#3830bcb4f1b8f2e162fa7f0b1e7e4995fb9ff6af"
+  integrity sha512-NV5ZgEoSheOnA0I6TCnj6S7As7iv+cAsGdWSqS4PCXL761pFenfzSv1/oioyqWgG31dNzrwccXB0wcjTNL7Jvw==
   dependencies:
+    "@nuxt/kit" "4.7.1"
+    "@unhead/vue" "^3.5.4"
     consola "^3.4.2"
     defu "^6.1.7"
     destr "^2.0.5"
-    errx "^0.2.2"
-    exsolve "^1.2.0"
-    ignore "^7.0.17"
-    klona "^2.0.6"
-    microdiff "^1.6.0"
-    nostics "^1.4.0"
-    package-manager-detector "^1.9.0"
-    pathe "^2.0.3"
-    rc9 "^3.1.0"
-    rou3 "^1.0.0"
-    scule "^1.3.0"
-    std-env "^4.3.0"
-    tinyexec "^1.4.0"
-    tinyglobby "^0.2.17"
-    unctx "^3.0.1"
-    unrouting "^0.3.3"
-    verkit "^0.5.0"
-
-"@nuxt/nitro-server@4.7.0":
-  version "4.7.0"
-  resolved "https://registry.yarnpkg.com/@nuxt/nitro-server/-/nitro-server-4.7.0.tgz#b52c3d772818c66735f54df7bf1e2e95b9322cd5"
-  integrity sha512-xn9PNNNVuD5ZY+wcv/1YIjsu4cAE5kixtmF7jkNNl6nhQGIV0sKa/Z+GPDJ4rCERDlGiUq5D0wzeS15Etpcd+w==
-  dependencies:
-    "@nuxt/kit" "4.7.0"
-    "@unhead/vue" "^3.4.3"
-    consola "^3.4.2"
-    defu "^6.1.7"
-    destr "^2.0.5"
-    devalue "^6.0.3"
+    devalue "^6.0.4"
     errx "^0.2.2"
     escape-string-regexp "^5.0.0"
     exsolve "^1.2.0"
     flru "^1.0.2"
     h3 "^1.15.11"
     impound "^1.2.1"
-    js-tokens "^10.0.1"
+    js-tokens "^10.0.2"
     klona "^2.0.6"
     mocked-exports "^0.1.1"
     my-bad "^1.3.1"
@@ -1684,30 +1619,29 @@
     ufo "^1.6.4"
     unctx "^3.0.1"
     unimport "^7.0.3"
-    unrouting "^0.3.2"
     unstorage "^1.17.6"
     vue "^3.5.46"
     vue-bundle-renderer "^2.5.0"
     vue-devtools-stub "^0.1.0"
 
-"@nuxt/nitro-v3-server@4.7.0":
-  version "4.7.0"
-  resolved "https://registry.yarnpkg.com/@nuxt/nitro-v3-server/-/nitro-v3-server-4.7.0.tgz#0f9fa4cf9cb92856ada2bfa4fac1b85f694a34bc"
-  integrity sha512-b6N2nUGIXlwqjlmxg1U1ktHS06yHSh+VmApCxsVXeXWJxKHUlgN/Q/GX6vh8RHTfHhz0EjzxnBcA1XNQUdhFvg==
+"@nuxt/nitro-v3-server@4.7.1":
+  version "4.7.1"
+  resolved "https://registry.yarnpkg.com/@nuxt/nitro-v3-server/-/nitro-v3-server-4.7.1.tgz#a71c72c1fcd0dd0406f710db8970f6dc41b18b82"
+  integrity sha512-oAhSF1ZlaKwH33XdUNMQLT2tRJxpMSphD6YEX1xUROLIyX5sOYzN4Tnb1aZqALrylKvbBjbNZ80hFdT4+qTL3Q==
   dependencies:
     "@jridgewell/sourcemap-codec" "^1.6.0"
-    "@nuxt/kit" "4.7.0"
-    "@unhead/vue" "^3.4.3"
+    "@nuxt/kit" "4.7.1"
+    "@unhead/vue" "^3.5.4"
     consola "^3.4.2"
     defu "^6.1.7"
     destr "^2.0.5"
-    devalue "^6.0.3"
+    devalue "^6.0.4"
     errx "^0.2.2"
     escape-string-regexp "^5.0.0"
     exsolve "^1.2.0"
     flru "^1.0.2"
     impound "^1.2.1"
-    js-tokens "^10.0.1"
+    js-tokens "^10.0.2"
     klona "^2.0.6"
     magic-string "^1.4.5"
     mocked-exports "^0.1.1"
@@ -1716,25 +1650,23 @@
     ofetch "^2.0.0-alpha.3"
     ohash "^2.0.12"
     pathe "^2.0.3"
-    rolldown "~1.2.19"
+    rolldown "~1.3.4"
     rou3 "^1.0.0"
     srvx "^1.0.8"
     std-env "^4.3.0"
     ufo "^1.6.4"
-    unctx "^3.0.1"
     unenv "^2.0.0-rc.25"
     unimport "^7.0.3"
     unplugin "^3.7.0"
-    unrouting "^0.3.2"
     unstorage "^2.0.0-beta.0"
     vue "^3.5.46"
     vue-bundle-renderer "^2.5.0"
     vue-devtools-stub "^0.1.0"
 
-"@nuxt/schema@4.7.0":
-  version "4.7.0"
-  resolved "https://registry.yarnpkg.com/@nuxt/schema/-/schema-4.7.0.tgz#2038da72e33780f31b26de5285047044c066b381"
-  integrity sha512-mk8c7FsavdcVximyaqauPk0Hr3YI53iJSIBAdlekvIP58BpTSiNptROAgXNwMgSBmYs1yTcUOew3QYCE2bo18A==
+"@nuxt/schema@4.7.1":
+  version "4.7.1"
+  resolved "https://registry.yarnpkg.com/@nuxt/schema/-/schema-4.7.1.tgz#e256d9f53adfc6f93a5573734070af8d2c5add80"
+  integrity sha512-WFJfprRwdnZElobCQPR9W2cqNZIkgMB3sWg1OeIqVmPwR5AFrHKt6kk+7BAEfhOV4Jz2WiLZSutEJo0Z5sjdZA==
   dependencies:
     "@vue/shared" "^3.5.46"
     defu "^6.1.7"
@@ -1743,7 +1675,7 @@
     pkg-types "^2.4.0"
     std-env "^4.3.0"
 
-"@nuxt/telemetry@^2.9.1":
+"@nuxt/telemetry@^2.9.2":
   version "2.9.2"
   resolved "https://registry.yarnpkg.com/@nuxt/telemetry/-/telemetry-2.9.2.tgz#53fd75fb8a54def55ae088d012158af246636fe1"
   integrity sha512-uQvcCiy+rF4YXXY7cMa5lV7R9CNMruRRh7xAF8OLsx/zU87E8qoM92froKTxS6yqVuk8g5T2gDZGko6jROtroA==
@@ -1753,15 +1685,15 @@
     rc9 "^3.1.0"
     std-env "^4.3.0"
 
-"@nuxt/vite-builder@4.7.0":
-  version "4.7.0"
-  resolved "https://registry.yarnpkg.com/@nuxt/vite-builder/-/vite-builder-4.7.0.tgz#bdeb326b328d37e500540e911db1e8a779a2ef20"
-  integrity sha512-W3tFmdjgew5nGvXNLHt8IdVV3rj+XXQ4EovKBE7pNKGu8mBJuiYUkmz0XvOp/IBhaZTPOIyVm2NjLbpjAEuqVw==
+"@nuxt/vite-builder@4.7.1":
+  version "4.7.1"
+  resolved "https://registry.yarnpkg.com/@nuxt/vite-builder/-/vite-builder-4.7.1.tgz#e222819fd1acef1baa79acfa2f3aa0615e726b58"
+  integrity sha512-zRDetbjs+xKHRO3k3xANzFdqCJdpOJgws1tNB1rEEWQffgX8r8k/QL6cw4nvhInfjaKeX/G/pxo0pq6IUTwRvg==
   dependencies:
-    "@nuxt/kit" "4.7.0"
+    "@nuxt/kit" "4.7.1"
     "@vitejs/plugin-vue" "^6.0.11"
     "@vitejs/plugin-vue-jsx" "^5.1.6"
-    autoprefixer "^10.7.0"
+    autoprefixer "^10.7.1"
     clickable-path "^0.1.1"
     consola "^3.4.2"
     cssnano "^9.9.0"
@@ -1770,30 +1702,30 @@
     exsolve "^1.2.0"
     generic-names "^4.0.0"
     get-port-please "^3.2.0"
-    js-tokens "^10.0.1"
+    js-tokens "^10.0.2"
     knitwork "^1.3.0"
     mocked-exports "^0.1.1"
     my-bad "^1.3.1"
     pathe "^2.0.3"
     pkg-types "^2.4.0"
-    postcss "^8.5.33"
+    postcss "^8.5.34"
     rolldown-string "^0.3.1"
     seroval "^1.8.2"
     std-env "^4.3.0"
     tinyglobby "^0.2.17"
     ufo "^1.6.4"
     unenv "^2.0.0-rc.25"
-    vite "^8.3.8"
+    vite "^8.4.0"
     vite-node "^6.0.0"
-    vite-plugin-checker "^1.0.0"
+    vite-plugin-checker "^1.1.0"
     vue-bundle-renderer "^2.5.0"
 
-"@nuxt/vite-server@4.7.0":
-  version "4.7.0"
-  resolved "https://registry.yarnpkg.com/@nuxt/vite-server/-/vite-server-4.7.0.tgz#7fffb345daa2e0c100761996f0c23db4e8026740"
-  integrity sha512-17Gskw8mKi50bQJOfUSDlTJEK9k9Z7ZVKH9jgTYMomrCNmTSsJjG53JJeqpR2qMv5HskuIPRt5TnKbEBajvHyg==
+"@nuxt/vite-server@4.7.1":
+  version "4.7.1"
+  resolved "https://registry.yarnpkg.com/@nuxt/vite-server/-/vite-server-4.7.1.tgz#a611739ce1475f8541308eec00322f8264c7a02b"
+  integrity sha512-5AJQJlynMXXDzwVsIt4fGfEX9C1I0jmUAh9jdzYK5V0yGSqli0h0/3UZXOZYJmm+697XOIKIFqLBTmzRgZc1gw==
   dependencies:
-    "@nuxt/kit" "4.7.0"
+    "@nuxt/kit" "4.7.1"
     defu "^6.1.7"
     exsolve "^1.2.0"
     mocked-exports "^0.1.1"
@@ -1830,11 +1762,6 @@
   version "0.160.0"
   resolved "https://registry.yarnpkg.com/@oxc-project/types/-/types-0.160.0.tgz#2cfb6c348a9c6b34b426da155d037260affb9710"
   integrity sha512-gw4k9syEmnckbOgw2A2FU1TBDdX9hfwV9jEn/uio65pguPzwWiXQS3OIJDMEhv9m06tj9XiEe6RoD0YA+LgreA==
-
-"@oxc-project/types@=0.156.0":
-  version "0.156.0"
-  resolved "https://registry.yarnpkg.com/@oxc-project/types/-/types-0.156.0.tgz#00e35b1ead490d81b4c7fe1dbfe35fc55e89c5e6"
-  integrity sha512-1Duyg48TdJNdyhEB8Xn1L36bT9Pv6GUtlKjHxOys8xkaF/rQq3XJE+bAurSK/AgIz5mGFsb77cn9Pb20+WCScw==
 
 "@parcel/watcher-wasm@^2.5.6":
   version "2.6.0"
@@ -1876,144 +1803,70 @@
   resolved "https://registry.yarnpkg.com/@repeaterjs/repeater/-/repeater-3.1.0.tgz#312b20a655e5b3ebfe8b1e04ec7df567bcb48d87"
   integrity sha512-TaoVksZRSx2KWYYpyLQtMQXXeS98VsgZImzW65xmiVgbYhXLk+aEsmzPLirqVuE4/XuUapH2iMtxUzaBNDzdSQ==
 
-"@rolldown/binding-android-arm-eabi@1.2.19":
-  version "1.2.19"
-  resolved "https://registry.yarnpkg.com/@rolldown/binding-android-arm-eabi/-/binding-android-arm-eabi-1.2.19.tgz#9525a98bc24c66c98a2b8131aa0a3dc577f9c42c"
-  integrity sha512-e+Ebe0WT+9tbXmNKPIiC8YrWAHYwug3m6i4p3rZGGulfZri1jtI4HslT+OZnFf/OIHowWF71DTlHwXBP2SiA7A==
-
 "@rolldown/binding-android-arm-eabi@1.3.4":
   version "1.3.4"
   resolved "https://registry.yarnpkg.com/@rolldown/binding-android-arm-eabi/-/binding-android-arm-eabi-1.3.4.tgz#227655b3d59f3ca5107bf3b2973c8d86d461c1e3"
   integrity sha512-xCW8CkL/ualx/SbYqeG9iK87lJCZGDQ0soE+kaORJ0Bd+pHALyE4qK7BStmEAyYWLEzZ3/biSIpA6/7GDFvzIg==
-
-"@rolldown/binding-android-arm64@1.2.19":
-  version "1.2.19"
-  resolved "https://registry.yarnpkg.com/@rolldown/binding-android-arm64/-/binding-android-arm64-1.2.19.tgz#9748436b8e87e7e966c173ce7763d2c53f294803"
-  integrity sha512-hOombrTJ+szt2ciEzS7oCA78lMPBgF5UMQWCJIyNfnrI7GLl8HYoFqCnpL2gcPOaXMqryGCU5ExdQKyDDcC+yA==
 
 "@rolldown/binding-android-arm64@1.3.4":
   version "1.3.4"
   resolved "https://registry.yarnpkg.com/@rolldown/binding-android-arm64/-/binding-android-arm64-1.3.4.tgz#868cff086aa4390b7599f917be3db099e298fba9"
   integrity sha512-5lifIO+b/prcM9sx/bkPN4w6UEToEfQ3gjhx0+0neuL+dkYskI792CfAq03T51jc8JFcaYXs2hi3l8RjiH/VWQ==
 
-"@rolldown/binding-darwin-arm64@1.2.19":
-  version "1.2.19"
-  resolved "https://registry.yarnpkg.com/@rolldown/binding-darwin-arm64/-/binding-darwin-arm64-1.2.19.tgz#c2b3792ec8929ea52e780cc496b2de0cbb3714a2"
-  integrity sha512-XoMA2pwCKGTQzUjPgtRwkedH4WmXhdIPKT6l6oOxd1PUbNodGI6DcBekgN7EC//+x3pfBYX/qL1gNmZAqivw5g==
-
 "@rolldown/binding-darwin-arm64@1.3.4":
   version "1.3.4"
   resolved "https://registry.yarnpkg.com/@rolldown/binding-darwin-arm64/-/binding-darwin-arm64-1.3.4.tgz#9759113d9e7d7c1067cd6d98acda6f271360c3ea"
   integrity sha512-RCgxTI4AJQxhVF//BI3ImQOsXTHrF4Eg+f99jBy8WoETA2kSEGFxpnrVmW0leQq/2aBR4R5AC6csmy3rc66e3Q==
-
-"@rolldown/binding-darwin-x64@1.2.19":
-  version "1.2.19"
-  resolved "https://registry.yarnpkg.com/@rolldown/binding-darwin-x64/-/binding-darwin-x64-1.2.19.tgz#a404bc505fbcb45bd5931a5527443ebdebbd898c"
-  integrity sha512-zo8EsSSwMZCY/e+fRnGaX02YGgvJD0yvhNi/9hpGPA2MJ9ZF8dPCw75UGfpI6OpQ/myR/dIYmogRvqiZD0TrXg==
 
 "@rolldown/binding-darwin-x64@1.3.4":
   version "1.3.4"
   resolved "https://registry.yarnpkg.com/@rolldown/binding-darwin-x64/-/binding-darwin-x64-1.3.4.tgz#44f4c4424c6323e19779bdb61f275232039906dc"
   integrity sha512-zNPJVVPUaDEj+L0lImoK3rFv2b+Z5gNijI6DWu/fcD3/1TfmRXKb9ZyxbSN+2AhlctqjbNzUvCsMa+EBhnEM4Q==
 
-"@rolldown/binding-freebsd-x64@1.2.19":
-  version "1.2.19"
-  resolved "https://registry.yarnpkg.com/@rolldown/binding-freebsd-x64/-/binding-freebsd-x64-1.2.19.tgz#f74f5a98daa5d9d4ad513560062ca0c1c6284b12"
-  integrity sha512-O8ISAOfI1nj7AuBPd30FSF47z7f7lzlk5poQVGgiikvQuGEBFYvW8ki+UEnT+YJPnNGjQzn304klt4O9FUE7mA==
-
 "@rolldown/binding-freebsd-x64@1.3.4":
   version "1.3.4"
   resolved "https://registry.yarnpkg.com/@rolldown/binding-freebsd-x64/-/binding-freebsd-x64-1.3.4.tgz#ebc226ad879d92e05e52813977cfe87a5d9386b6"
   integrity sha512-upP6g7ZIRy5by1RDQ/EphHIdJ5xK0eUD7sUgfZFWJ49s4XdbYsIvIlAPtrFpayR70Hhf9J22lb4Pm8/9FhrZmg==
-
-"@rolldown/binding-linux-arm-gnueabihf@1.2.19":
-  version "1.2.19"
-  resolved "https://registry.yarnpkg.com/@rolldown/binding-linux-arm-gnueabihf/-/binding-linux-arm-gnueabihf-1.2.19.tgz#922c8d9f094866fc9062a6583618b49fa8f81926"
-  integrity sha512-/lYCba5NO0yq4S0jGMH8QTBtkvQxoXjoQWzF5BcWp9MjB9jxVRD1GQDNofkVjcOj30DWyhLIN/4Oe60JKzaONw==
 
 "@rolldown/binding-linux-arm-gnueabihf@1.3.4":
   version "1.3.4"
   resolved "https://registry.yarnpkg.com/@rolldown/binding-linux-arm-gnueabihf/-/binding-linux-arm-gnueabihf-1.3.4.tgz#44b597973f34294e33695c40003e80b7add2ec4f"
   integrity sha512-SAX5C5+poMLCxu8dkPF6h5yst40rkzs+9Y3cbPn2OFSydmHjAEprrGi64zGgnYyPIVZfdGUFqJ2fJbfbnHI+mA==
 
-"@rolldown/binding-linux-arm64-gnu@1.2.19":
-  version "1.2.19"
-  resolved "https://registry.yarnpkg.com/@rolldown/binding-linux-arm64-gnu/-/binding-linux-arm64-gnu-1.2.19.tgz#bf65d9ea72c10a48f322a2c08f2b68f0f7a7f8e0"
-  integrity sha512-pm/apFMBnSbFb3O6nG5pHO1iqHhZrjGDFEjSm+ot9J17XXPvH9L90y5h+jgfHCE+Qdlsvy8qKEcU4VKxgjD+vA==
-
 "@rolldown/binding-linux-arm64-gnu@1.3.4":
   version "1.3.4"
   resolved "https://registry.yarnpkg.com/@rolldown/binding-linux-arm64-gnu/-/binding-linux-arm64-gnu-1.3.4.tgz#64c03e27dfef282371fdd6ceda3f8810c8a31358"
   integrity sha512-nwHqdlRZS6GWBef3dG5/pMY6RNTBBUjj7s0Da+m6xsFpe7jx6IC46SLZcCu8f46JOfCovZmwnrz51EzGE+7Fyw==
-
-"@rolldown/binding-linux-arm64-musl@1.2.19":
-  version "1.2.19"
-  resolved "https://registry.yarnpkg.com/@rolldown/binding-linux-arm64-musl/-/binding-linux-arm64-musl-1.2.19.tgz#fd620b5dd1797d1a6ce549961079a49a9062d832"
-  integrity sha512-K1SmQp3FFichn8oqrNIwvFoZ5wcvjC7goBzpaMNvLf9FZc+QB/QvLmnpJZgAAGHiD980tP8FZZnXk2K94rvlxg==
 
 "@rolldown/binding-linux-arm64-musl@1.3.4":
   version "1.3.4"
   resolved "https://registry.yarnpkg.com/@rolldown/binding-linux-arm64-musl/-/binding-linux-arm64-musl-1.3.4.tgz#5b3984ae3f164e5ffcfca4dca9d298ac8b0dea8f"
   integrity sha512-Gr78X2ur/AgLCkmZgHffk/FerIX8S5zb/eII4bCcvJo0ANzeXhTShahdNbpnY6bpiszIAgIfiuKS9ziziWsamw==
 
-"@rolldown/binding-linux-ppc64-gnu@1.2.19":
-  version "1.2.19"
-  resolved "https://registry.yarnpkg.com/@rolldown/binding-linux-ppc64-gnu/-/binding-linux-ppc64-gnu-1.2.19.tgz#d701ce9fbcc63cfdabccaca83b3786851870a81b"
-  integrity sha512-I0xwD57jP/3A7+5UPZin2w8Y7XHEmEM5zqpYZOcQ45MlNW6tUJUziymV3yRr7rL4vwyfEcRsRksC4a7Kc08p5Q==
-
 "@rolldown/binding-linux-ppc64-gnu@1.3.4":
   version "1.3.4"
   resolved "https://registry.yarnpkg.com/@rolldown/binding-linux-ppc64-gnu/-/binding-linux-ppc64-gnu-1.3.4.tgz#59cbf1cc84f510ef447dc83d19426ca2788be1a0"
   integrity sha512-o9Wcn8nWrsQasaBRYM4d//FwhlBsTJYWkPVlhlt6FwzpwEoovY4IopRZjk5Fq3+ntRuSDORJjF/nA8sFeF2q6w==
-
-"@rolldown/binding-linux-s390x-gnu@1.2.19":
-  version "1.2.19"
-  resolved "https://registry.yarnpkg.com/@rolldown/binding-linux-s390x-gnu/-/binding-linux-s390x-gnu-1.2.19.tgz#278165bb0d877aaf99c6713997c29a48f5aa98de"
-  integrity sha512-BrtEHT24SNXj9HiXqy+s/kXiSiQGt6EKCPUlRirAoIioVxKGnbXBUEkbZASAei7iZJB0/Ynm+0JP00Ipx7AnSw==
 
 "@rolldown/binding-linux-s390x-gnu@1.3.4":
   version "1.3.4"
   resolved "https://registry.yarnpkg.com/@rolldown/binding-linux-s390x-gnu/-/binding-linux-s390x-gnu-1.3.4.tgz#33c3f57da3c624b44f08d6140483458d661a9b58"
   integrity sha512-UDWu4jkVcx2kiBKm3Ec//4lVCbeTWj8gmJ9SyLWCdLWtTlyq7fQVeVV/14nXvRtSLErvJ2+yA/Ux5taS31Y17Q==
 
-"@rolldown/binding-linux-x64-gnu@1.2.19":
-  version "1.2.19"
-  resolved "https://registry.yarnpkg.com/@rolldown/binding-linux-x64-gnu/-/binding-linux-x64-gnu-1.2.19.tgz#3aaea578ecdfd10c83ec4a14db5b70332a761996"
-  integrity sha512-rm75/9DkHKeU2WnA8w4X94WGYgLlDCFCfkQC+4bguVJmC/jvDRv2B+2wLOYhyE0fVuv7//Ckk39OoOufyCu76Q==
-
 "@rolldown/binding-linux-x64-gnu@1.3.4":
   version "1.3.4"
   resolved "https://registry.yarnpkg.com/@rolldown/binding-linux-x64-gnu/-/binding-linux-x64-gnu-1.3.4.tgz#c7c5828d1b96d49dd1522c95354e10daa4fed808"
   integrity sha512-W9mGtTa0w4fWh8RLMNPyaEhhcuqUfO07Q4I1bBc4PDMNg7gQSw0yPQNQ3D0qwbkXwxbyL4YrIzc8n6k1vuFExQ==
-
-"@rolldown/binding-linux-x64-musl@1.2.19":
-  version "1.2.19"
-  resolved "https://registry.yarnpkg.com/@rolldown/binding-linux-x64-musl/-/binding-linux-x64-musl-1.2.19.tgz#c2bf446da87bc4e0415783804ae1ef5d111b40ac"
-  integrity sha512-irh/4+iYFM4GAzpluDErgjz89bj6NDtqqMAG/6O1LG38Ed3NpyebzCpcVNkFW8uhy+/3/BocUvnXDR33CXWe9A==
 
 "@rolldown/binding-linux-x64-musl@1.3.4":
   version "1.3.4"
   resolved "https://registry.yarnpkg.com/@rolldown/binding-linux-x64-musl/-/binding-linux-x64-musl-1.3.4.tgz#fd111c5150ccb10aaa63f7e423f967c9eebc4fe7"
   integrity sha512-8B+ofyQZ7/aCmkqnyMonPr5zKLqMVNczhRGFNtdIuItiwNn8iQWJawMq2E58r7bxD1XEbtRRsULY/eCWwZQ01Q==
 
-"@rolldown/binding-openharmony-arm64@1.2.19":
-  version "1.2.19"
-  resolved "https://registry.yarnpkg.com/@rolldown/binding-openharmony-arm64/-/binding-openharmony-arm64-1.2.19.tgz#a1af82349263b8fe30e821ecd35757a40f839eab"
-  integrity sha512-+KWTWNoPt+CfSq94CiceWu3yPE+QzkaG+phPyz9G60tmZLwfQkcA4AeksafzvJAw4pvg1mcd5a1TkUqVv0s4JA==
-
 "@rolldown/binding-openharmony-arm64@1.3.4":
   version "1.3.4"
   resolved "https://registry.yarnpkg.com/@rolldown/binding-openharmony-arm64/-/binding-openharmony-arm64-1.3.4.tgz#1759a77b636b4e23fc6b6cb72485c2341a5cb7a8"
   integrity sha512-TlD0FSZaC7o2B4NCe9V5N11ugTnhzTM9ksj4sgRLvrKosDzjEkvlsTX3ehkw4ZlPv8AADimZZTvJGEa16pfXug==
-
-"@rolldown/binding-wasm32-wasi@1.2.19":
-  version "1.2.19"
-  resolved "https://registry.yarnpkg.com/@rolldown/binding-wasm32-wasi/-/binding-wasm32-wasi-1.2.19.tgz#d49495c4301c6d2cc45c6d7fb17e7fc848db7b7f"
-  integrity sha512-7EH+skOsl5qpWnK0vzamgJFhOv1cwxQpsxm8tI883K9fur5c27p8q87fzEO6BbBPabA2/+s/zR63/pLc137iOg==
-  dependencies:
-    "@emnapi/core" "2.0.0-beta.2"
-    "@emnapi/runtime" "2.0.0-beta.2"
-    "@napi-rs/wasm-runtime" "1.2.6"
 
 "@rolldown/binding-wasm32-wasi@1.3.4":
   version "1.3.4"
@@ -2022,20 +1875,10 @@
   dependencies:
     "@oxc-project/types" "0.160.0"
 
-"@rolldown/binding-win32-arm64-msvc@1.2.19":
-  version "1.2.19"
-  resolved "https://registry.yarnpkg.com/@rolldown/binding-win32-arm64-msvc/-/binding-win32-arm64-msvc-1.2.19.tgz#ef8b5d6aa323d50bc7db2abe346f6776b7c41aec"
-  integrity sha512-3Q1Yg1Q7tEvBWoZf5rFvG/GKZQPgwfru+p4wBajDfJFBs0SHCpL++dfTjW9gyAKd1T7ZpIYvdaUax7Pa/IhFVQ==
-
 "@rolldown/binding-win32-arm64-msvc@1.3.4":
   version "1.3.4"
   resolved "https://registry.yarnpkg.com/@rolldown/binding-win32-arm64-msvc/-/binding-win32-arm64-msvc-1.3.4.tgz#b2c9517485b6f8d42010f840280fad488d022286"
   integrity sha512-8adGMrNtrdzi2WD1ozhYapER59gD8Q/DV6SCKJlyG2HqULPdeQUBvMa33lTsiEYwIqTZUaIU2MmvPp5f1wbtXA==
-
-"@rolldown/binding-win32-x64-msvc@1.2.19":
-  version "1.2.19"
-  resolved "https://registry.yarnpkg.com/@rolldown/binding-win32-x64-msvc/-/binding-win32-x64-msvc-1.2.19.tgz#29c831583f6c84dd2724550ced4512723395462c"
-  integrity sha512-y/sqRRc6d7hECzOFc5n3LSeqctmIp9mMjY1Kq4s14uLPd/LZ4z7i1zrW6fMtp2mPeuQIC4e6ULMcwQzMomqQag==
 
 "@rolldown/binding-win32-x64-msvc@1.3.4":
   version "1.3.4"
@@ -2310,13 +2153,6 @@
   resolved "https://registry.yarnpkg.com/@turbo/windows-arm64/-/windows-arm64-2.11.13.tgz#e7a9849c506d0695473870a5f3d6cc3435fd86ed"
   integrity sha512-YdRHWstBUHWt/eChOEM4f9LT0dPiWK5SNgtV77bLCr3JNke9M5E7metqelNYj+tXe36dH0BZrk2CMnFlWqHKng==
 
-"@tybys/wasm-util@^0.10.3":
-  version "0.10.5"
-  resolved "https://registry.yarnpkg.com/@tybys/wasm-util/-/wasm-util-0.10.5.tgz#b3404a492dfbd65ba1c41c6f0a21f5e2d19b9053"
-  integrity sha512-dOGOPxlaNV+G046mZzN+9C0dAcQZeSKcXiVaM0TYy/LM4ttTmgSBDxYfovcYI8Em3+eAbiAYpvWLOv8+ZVRJKA==
-  dependencies:
-    tslib "^2.4.0"
-
 "@types/convert-source-map@^2.0.0":
   version "2.0.3"
   resolved "https://registry.yarnpkg.com/@types/convert-source-map/-/convert-source-map-2.0.3.tgz#e586c22ca4af2d670d47d32d7fe365d5c5558695"
@@ -2476,7 +2312,7 @@
     oxc-walker "^1.1.1"
     unplugin "^3.3.0"
 
-"@unhead/vue@^3.4.3":
+"@unhead/vue@^3.5.4":
   version "3.5.5"
   resolved "https://registry.yarnpkg.com/@unhead/vue/-/vue-3.5.5.tgz#7220a600d4b2da6ecdae9e2d3ea21e86bb7d8ef9"
   integrity sha512-hNT6/DL0AIboV0CISNlvuJehnLhITjA6uKRdCrWzAC+kR4eNdxMYkuwmYAQ7cE3giN9H2VZhQlieWPonfaYd2g==
@@ -3015,7 +2851,7 @@ auto-bind@~4.0.0:
   resolved "https://registry.yarnpkg.com/auto-bind/-/auto-bind-4.0.0.tgz#e3589fc6c2da8f7ca43ba9f84fa52a744fc997fb"
   integrity sha512-Hdw8qdNiqdJ8LqT0iK0sVzkFbzg6fhnQqqfWhBDxcHZvU75+B+ayzTy8x+k5Ix0Y92XOhOUlx74ps+bA6BeYMQ==
 
-autoprefixer@^10.4.20, autoprefixer@^10.7.0:
+autoprefixer@^10.4.20, autoprefixer@^10.7.1:
   version "10.7.1"
   resolved "https://registry.yarnpkg.com/autoprefixer/-/autoprefixer-10.7.1.tgz#8ff07e1c11b7d34dc58e1e62fabc9afa90654d25"
   integrity sha512-31gytPEDUG/d6BMWYKP32EyyLmA0fxcR1sRuLsaOXrxq4qNVFcRLx9SUuWRqqoNzpynlxcyDHvCuOMjnWNJ9mQ==
@@ -3717,7 +3553,7 @@ detect-libc@^2.0.0, detect-libc@^2.0.3:
   resolved "https://registry.yarnpkg.com/detect-libc/-/detect-libc-2.1.2.tgz#689c5dcdc1900ef5583a4cb9f6d7b473742074ad"
   integrity sha512-Btj2BOOO83o3WyH59e8MgXsxEQVcarkUOpEYrubB0urwnN10yQ364rsiByU11nZlqWYZm05i/of7io4mzihBtQ==
 
-devalue@^6.0.3:
+devalue@^6.0.4:
   version "6.0.4"
   resolved "https://registry.yarnpkg.com/devalue/-/devalue-6.0.4.tgz#9843a39e2a1ec7df5af1f205790a5a768ec82c19"
   integrity sha512-8L3d5HaKt6/wnWKRtwmJu7qrLM6YiGb6mxktIFfgjQzQzIAR5vAZdHioZv/252Pp4SN/xu47oxe7RlwoZzWTTA==
@@ -4720,7 +4556,7 @@ ignore-by-default@^1.0.1:
   resolved "https://registry.yarnpkg.com/ignore-by-default/-/ignore-by-default-1.0.1.tgz#48ca6d72f6c6a3af00a9ad4ae6876be3889e2b09"
   integrity sha512-Ius2VYcGNk7T90CppJqcIkS5ooHUZyIQK+ClZfMfMNFEF9VSE73Fq+906u/CWu92x4gzZMWOwfFYckPObzdEbA==
 
-ignore@^7.0.16, ignore@^7.0.17, ignore@^7.0.5, ignore@^7.0.6:
+ignore@^7.0.17, ignore@^7.0.5, ignore@^7.0.6:
   version "7.0.17"
   resolved "https://registry.yarnpkg.com/ignore/-/ignore-7.0.17.tgz#53766c7486ac0b5a1449076bcf081bae0341436a"
   integrity sha512-0c3zcBRlWmcKhcIQWckzkYncJRv5HHB8O32wO/FcWL8DDXWDJgiEF6SX9ThbTv5h/eZ+xJK+VvDjjQ+cQJhp3Q==
@@ -5020,7 +4856,7 @@ joycon@^3.1.1:
   resolved "https://registry.yarnpkg.com/joycon/-/joycon-3.1.1.tgz#bce8596d6ae808f8b68168f5fc69280996894f03"
   integrity sha512-34wB/Y7MW7bzjKRjUKTa46I2Z7eV62Rkhva+KkopW7Qvv/OSWBqvkSY7vusOPrNuZcUG3tApvdVgNB8POj3SPw==
 
-js-tokens@^10.0.0, js-tokens@^10.0.1:
+js-tokens@^10.0.0, js-tokens@^10.0.2:
   version "10.0.2"
   resolved "https://registry.yarnpkg.com/js-tokens/-/js-tokens-10.0.2.tgz#6fcfc1d2ebba2227445f591ed95f6b056185ac37"
   integrity sha512-DXL98F5NsFBwDz7kcb4UUlrg9ePDgBCPjK4inUYi5gahxsTrKNW8Oh6F3WAuh7hntbP41EL/DkUYccRsDfLQLQ==
@@ -5547,7 +5383,7 @@ mocked-exports@^0.1.1:
   resolved "https://registry.yarnpkg.com/mocked-exports/-/mocked-exports-0.1.1.tgz#6916efea9a9dd0f4abd6a0a72526f56a76c966ea"
   integrity sha512-aF7yRQr/Q0O2/4pIXm6PZ5G+jAd7QS4Yu8m+WEeEHGnbo+7mE36CbLSDQiXYV8bVL3NfmdeqPJct0tUlnjVSnA==
 
-modern-tar@^0.8.6:
+modern-tar@^0.8.7:
   version "0.8.7"
   resolved "https://registry.yarnpkg.com/modern-tar/-/modern-tar-0.8.7.tgz#17851bd0bd3999c1a41ac1625e98ac8faef5ff6e"
   integrity sha512-q17gyzLiCw2wf/Rcl5c3EA5ynB2hOHb5+qMpbaILOQBaTiBx9bumfXC5sMk0wQrVoLtlBhW77dJTnLArlczsGg==
@@ -5556,11 +5392,6 @@ ms@^2.1.1, ms@^2.1.3:
   version "2.1.3"
   resolved "https://registry.yarnpkg.com/ms/-/ms-2.1.3.tgz#574c8138ce1d2b5861f0b44579dbadd60c6615b2"
   integrity sha512-6FlzubTLZG3J2a/NVCAleEhjzq5oxgHyaCU9yYXvcLsvoVaHJq/s5xXI6/XXP6tz7R9xAOtHnSO/tXtF3WRTlA==
-
-muggle-string@^0.4.1:
-  version "0.4.1"
-  resolved "https://registry.yarnpkg.com/muggle-string/-/muggle-string-0.4.1.tgz#3b366bd43b32f809dc20659534dd30e7c8a0d328"
-  integrity sha512-VNTrAak/KhO2i8dqqnqnAHOa3cYBwXEZe9h+D5h/1ZqFSTEFHdM65lR7RoIqq3tBBYavsOXV84NoHXZ0AkPyqQ==
 
 muggle-string@^1.0.4:
   version "1.0.6"
@@ -5795,24 +5626,24 @@ nth-check@^2.1.1:
   dependencies:
     boolbase "^1.0.0"
 
-nuxt@4.7.0:
-  version "4.7.0"
-  resolved "https://registry.yarnpkg.com/nuxt/-/nuxt-4.7.0.tgz#e95d42190ac453c7ac547831693a891128e9641a"
-  integrity sha512-EancrkdwxojFZn0cjmB1xe1eBHml1j5JUCZM7oIaPqyYsgU21UUqxEOuNn1hdnBM3lcRiBqS85DlU/9Fcx9NTg==
+nuxt@4.7.1:
+  version "4.7.1"
+  resolved "https://registry.yarnpkg.com/nuxt/-/nuxt-4.7.1.tgz#3c96b966668847e6c49cb5aae1d729eaadce9f99"
+  integrity sha512-VcXdf665AufKXfoNY3wnomAqi764KHL5zMYkTyeBLgrjI6tTW7mKfbiBsDuqg8wIrS51H4jkQnQzddtNzhWuYA==
   dependencies:
     "@dxup/nuxt" "^0.5.11"
     "@jridgewell/trace-mapping" "^0.3.31"
-    "@nuxt/cli" "^4.1.0"
+    "@nuxt/cli" "^4.1.1"
     "@nuxt/devalue" "^2.0.2"
-    "@nuxt/devtools-onboard" "^4.2.0"
-    "@nuxt/kit" "4.7.0"
-    "@nuxt/nitro-server" "4.7.0"
-    "@nuxt/nitro-v3-server" "4.7.0"
-    "@nuxt/schema" "4.7.0"
-    "@nuxt/telemetry" "^2.9.1"
-    "@nuxt/vite-builder" "4.7.0"
-    "@nuxt/vite-server" "4.7.0"
-    "@unhead/vue" "^3.4.3"
+    "@nuxt/devtools-onboard" "^4.2.2"
+    "@nuxt/kit" "4.7.1"
+    "@nuxt/nitro-server" "4.7.1"
+    "@nuxt/nitro-v3-server" "4.7.1"
+    "@nuxt/schema" "4.7.1"
+    "@nuxt/telemetry" "^2.9.2"
+    "@nuxt/vite-builder" "4.7.1"
+    "@nuxt/vite-server" "4.7.1"
+    "@unhead/vue" "^3.5.4"
     "@vue/shared" "^3.5.46"
     chokidar "^6.0.0"
     clickable-path "^0.1.1"
@@ -5821,21 +5652,21 @@ nuxt@4.7.0:
     cookie-es "^3.1.1"
     defu "^6.1.7"
     destr "^2.0.5"
-    devalue "^6.0.3"
+    devalue "^6.0.4"
     errx "^0.2.2"
     escape-string-regexp "^5.0.0"
     exsolve "^1.2.0"
     fetchdts "^0.2.0"
     fnv1a-64 "^0.1.2"
     hookable "^6.1.2"
-    ignore "^7.0.16"
+    ignore "^7.0.17"
     impound "^1.2.1"
     iron-webcrypto "^2.0.0"
     jiti "^2.7.0"
     klona "^2.0.6"
     knitwork "^1.3.0"
     magic-string "^1.4.5"
-    modern-tar "^0.8.6"
+    modern-tar "^0.8.7"
     my-bad "^1.3.1"
     nostics "^1.4.0"
     object-identity "^0.2.3"
@@ -5854,18 +5685,17 @@ nuxt@4.7.0:
     tinyglobby "^0.2.17"
     ufo "^1.6.4"
     ultrahtml "^1.7.0"
-    uncrypto "^0.1.3"
     unctx "^3.0.1"
-    undici "^8.13.1"
-    unhead "^3.4.3"
+    undici "^8.14.0"
+    unhead "^3.5.4"
     unimport "^7.0.3"
     unplugin "^3.7.0"
-    unrouting "^0.3.2"
+    unrouting "^0.3.3"
     verkit "^0.5.0"
     vue "^3.5.46"
     vue-bundle-renderer "^2.5.0"
     vue-component-type-helpers "^3.3.14"
-    vue-router "^5.5.1"
+    vue-router "^5.5.3"
 
 object-assign@^4.0.1:
   version "4.1.1"
@@ -6287,7 +6117,7 @@ postcss-value-parser@^4.0.0, postcss-value-parser@^4.2.0:
   resolved "https://registry.yarnpkg.com/postcss-value-parser/-/postcss-value-parser-4.2.0.tgz#723c09920836ba6d3e5af019f92bc0971c02e514"
   integrity sha512-1NNCs6uurfkVbeXG4S8JFT9t19m45ICnif8zWLd5oPSZ50QnwMfK+H3jv408d4jw/7Bttv5axS5IiHoLaVNHeQ==
 
-postcss@^8.4.47, postcss@^8.5.3, postcss@^8.5.32, postcss@^8.5.33, postcss@^8.5.34:
+postcss@^8.4.47, postcss@^8.5.3, postcss@^8.5.32, postcss@^8.5.34:
   version "8.5.34"
   resolved "https://registry.yarnpkg.com/postcss/-/postcss-8.5.34.tgz#2c831942dc7c6896aa87e891e6e38c8f56f02c3f"
   integrity sha512-P1Qzj0XXZjMda74C7qiVnBG90UKNbyNUAOeQRBW8X63RsIMV57gevRqjnkELdwtZ/S2/uQFksJhmwuN8xShLPw==
@@ -6543,31 +6373,6 @@ rolldown-string@^0.3.1:
   integrity sha512-dv8GOXkYqUQdI0rsXB8hmzO95pKWSuX2eg5/JSJa9czfEVIFuKNR7ZJDfat8LlmD35RAhWY+evS7/wXXqFDfSg==
   dependencies:
     magic-string "^1.0.0"
-
-rolldown@~1.2.19:
-  version "1.2.19"
-  resolved "https://registry.yarnpkg.com/rolldown/-/rolldown-1.2.19.tgz#259be7978a73d9f223480f8cd10d39e45075e159"
-  integrity sha512-QIiV1J9d0pzN4jeeTH4sjPy0AZ6cAy2cG0ExeoE1+U8Rvj+hR3gYkokx0YbeUNGlZqiQJJ2utcETe0oKXwzsuA==
-  dependencies:
-    "@oxc-project/types" "=0.156.0"
-    "@rolldown/pluginutils" "^1.0.0"
-  optionalDependencies:
-    "@rolldown/binding-android-arm-eabi" "1.2.19"
-    "@rolldown/binding-android-arm64" "1.2.19"
-    "@rolldown/binding-darwin-arm64" "1.2.19"
-    "@rolldown/binding-darwin-x64" "1.2.19"
-    "@rolldown/binding-freebsd-x64" "1.2.19"
-    "@rolldown/binding-linux-arm-gnueabihf" "1.2.19"
-    "@rolldown/binding-linux-arm64-gnu" "1.2.19"
-    "@rolldown/binding-linux-arm64-musl" "1.2.19"
-    "@rolldown/binding-linux-ppc64-gnu" "1.2.19"
-    "@rolldown/binding-linux-s390x-gnu" "1.2.19"
-    "@rolldown/binding-linux-x64-gnu" "1.2.19"
-    "@rolldown/binding-linux-x64-musl" "1.2.19"
-    "@rolldown/binding-openharmony-arm64" "1.2.19"
-    "@rolldown/binding-wasm32-wasi" "1.2.19"
-    "@rolldown/binding-win32-arm64-msvc" "1.2.19"
-    "@rolldown/binding-win32-x64-msvc" "1.2.19"
 
 rolldown@~1.3.4:
   version "1.3.4"
@@ -7375,10 +7180,10 @@ undici-types@~8.9.0:
   resolved "https://registry.yarnpkg.com/undici-types/-/undici-types-8.9.0.tgz#e240d97c8b5d85e5347ce73d25865c7906c1ec9f"
   integrity sha512-KTDyRTYX8sWmKXAikPHHSyc63CRPETMctyjKFupcC6OBLXT3xsN0e9aF7m+mIXutFWpUXuedtowG7iLOzp0kQg==
 
-undici@^8.13.1:
-  version "8.14.0"
-  resolved "https://registry.yarnpkg.com/undici/-/undici-8.14.0.tgz#25f8b8172b69c5f67f1b671522052030451748e6"
-  integrity sha512-MqM6wqORYo0jb1WFUwFKZTFWFz6VeBMPj9op5Hq+RvlrQjISQCyLEfx5+/iqOLWC/LL1HliJ5t0NP1BgYpXeVQ==
+undici@^8.14.0:
+  version "8.14.1"
+  resolved "https://registry.yarnpkg.com/undici/-/undici-8.14.1.tgz#3f89641da088c09a0dc64d1b92b27b6fc9b55fd9"
+  integrity sha512-mZ8eZekRw1Cv94xAigmXNwZJqvLz8VSt4w61TYkf61twqjTMog818vNzOIbnnuUeyWE5VrKQHG3607WVwRHEGQ==
 
 unenv@2.0.0-rc.24:
   version "2.0.0-rc.24"
@@ -7394,7 +7199,7 @@ unenv@^2.0.0-rc.25:
   dependencies:
     pathe "^2.0.3"
 
-unhead@3.5.5, unhead@^3.4.3:
+unhead@3.5.5, unhead@^3.5.4:
   version "3.5.5"
   resolved "https://registry.yarnpkg.com/unhead/-/unhead-3.5.5.tgz#4a5e48cb646195929612b156a9d8edac6def24fd"
   integrity sha512-HLrWOacH3qBUFN/LTTX4UEZPu6d0desJUhw73URNfy4FDj907lTpDbeogy6j+F/tePaY4jjUxapIUYRWyhLaSw==
@@ -7491,7 +7296,7 @@ unplugin@^3.0.0, unplugin@^3.3.0, unplugin@^3.7.0:
     picomatch "^4.0.7"
     webpack-virtual-modules "^0.6.2"
 
-unrouting@^0.3.2, unrouting@^0.3.3:
+unrouting@^0.3.3:
   version "0.3.3"
   resolved "https://registry.yarnpkg.com/unrouting/-/unrouting-0.3.3.tgz#7325edfc4d97a67ed657e5f09e6450049810742e"
   integrity sha512-fRK6k3geR/Ja5+23sN1+PHApiPvySUkTdFwWrz9suAKqy1NZ2ATbI3Lm1319ymB/0QMJOBvNnR4i9EL/65z3Jg==
@@ -7619,7 +7424,7 @@ vite-node@^6.0.0:
     pathe "^2.0.3"
     vite "^8.0.0"
 
-vite-plugin-checker@^1.0.0:
+vite-plugin-checker@^1.1.0:
   version "1.1.0"
   resolved "https://registry.yarnpkg.com/vite-plugin-checker/-/vite-plugin-checker-1.1.0.tgz#bb7edffc4dd07f52e3fd21a13820e751264758af"
   integrity sha512-div6bd92uVpoTNUm3WYqlFQnc9MvAX8urim8VYjk14+15wzsefxs3DFO1S2WTlF1Gtg+4IWkfcsbyhqarQsusQ==
@@ -7630,7 +7435,7 @@ vite-plugin-checker@^1.0.0:
     picomatch "^4.0.4"
     tinyexec "^1.2.4"
 
-vite@^8.0.0, vite@^8.3.8:
+vite@^8.0.0, vite@^8.4.0:
   version "8.4.1"
   resolved "https://registry.yarnpkg.com/vite/-/vite-8.4.1.tgz#f0a2420d6965e21b7876d3076132ca93ac7d9e82"
   integrity sha512-2bl8n3+GkKBKQQR8CZC+t+3NvjWCBNh9S0Dbfu7hr7+Jjeg71jcZk7uKF6mo8GZXjIws+Nl6jhvAfHUO320VuQ==
@@ -7673,10 +7478,10 @@ vue-eslint-parser@^10.4.1:
     esquery "^1.6.0"
     semver "^7.6.3"
 
-vue-router@5.5.1:
-  version "5.5.1"
-  resolved "https://registry.yarnpkg.com/vue-router/-/vue-router-5.5.1.tgz#ced37e869519414f1d897656edd89657c309d697"
-  integrity sha512-lUENd/QIhKd2HWACnXID3us0GWBnuOi3BwkTUzce2+4nfM/b3seV5saNURM9+wt48/qUxviotpcm7yFxC0U4qA==
+vue-router@5.6.0:
+  version "5.6.0"
+  resolved "https://registry.yarnpkg.com/vue-router/-/vue-router-5.6.0.tgz#3c61f6ab6b6193b01220180fef7841040a141498"
+  integrity sha512-hOoP9WhMwSI7mJrXMw82OYiKxFsUv4EXjSD6p9Hti81uRtSxgOousPOqnCvEbFfUHtW5XOQl49Tl6mzrvbsHaw==
   dependencies:
     "@vue-macros/common" "^3.1.4"
     "@vue/devtools-api" "^8.2.1"
@@ -7686,7 +7491,7 @@ vue-router@5.5.1:
     local-pkg "^2.0.0"
     magic-string "^1.4.5"
     mlly "^1.8.2"
-    muggle-string "^0.4.1"
+    muggle-string "^1.0.4"
     nostics "^1.3.0"
     pathe "^2.0.3"
     picomatch "^4.0.7"
@@ -7695,7 +7500,7 @@ vue-router@5.5.1:
     unplugin "^3.7.0"
     unplugin-utils "^0.3.2"
 
-vue-router@^5.5.1:
+vue-router@^5.5.3:
   version "5.6.1"
   resolved "https://registry.yarnpkg.com/vue-router/-/vue-router-5.6.1.tgz#c6483c2e4bd01dd67391c7afef09203704c6ed23"
   integrity sha512-CgcxR/XBuqaDKwu0QnSEzosjPq7hbLXVhov5SD8CHmnh6NYjJRHuWFOfJhZvB6XCc7NGYl6sttHRxai+VUJ30g==
