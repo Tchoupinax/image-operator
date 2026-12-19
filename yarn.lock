@@ -840,7 +840,18 @@
     auto-bind "~4.0.0"
     tslib "^2.8.1"
 
-"@graphql-codegen/typescript-operations@7.0.4", "@graphql-codegen/typescript-operations@^7.0.3":
+"@graphql-codegen/typescript-operations@7.0.5":
+  version "7.0.5"
+  resolved "https://registry.yarnpkg.com/@graphql-codegen/typescript-operations/-/typescript-operations-7.0.5.tgz#7576091fcd1468c3b090eaf4c8ae3ba518f9c06a"
+  integrity sha512-BLAWwJOMeArLXDWVInjcPtry4zIfWtnIhZMIbM584I46bCSESTIkcb5yv17spK+onJPKi3QWMPu1iL9VTHZd5A==
+  dependencies:
+    "@graphql-codegen/plugin-helpers" "^8.0.0"
+    "@graphql-codegen/schema-ast" "^7.0.0"
+    "@graphql-codegen/visitor-plugin-common" "^8.0.5"
+    auto-bind "^5.0.0"
+    tslib "^2.8.0"
+
+"@graphql-codegen/typescript-operations@^7.0.3":
   version "7.0.4"
   resolved "https://registry.yarnpkg.com/@graphql-codegen/typescript-operations/-/typescript-operations-7.0.4.tgz#1fdb336ac69e12bcb873fb6e206245967a281e54"
   integrity sha512-8oKudfOms7FEUM6HBLwUXaH8zGZlKkJs0azZ08iuKvT3CjMwErU/H4QvLiICfA+dAmIYa09OAKo3gwo7BQ/E+Q==
@@ -851,7 +862,18 @@
     auto-bind "^5.0.0"
     tslib "^2.8.0"
 
-"@graphql-codegen/typescript@7.0.1", "@graphql-codegen/typescript@^7.0.1":
+"@graphql-codegen/typescript@7.0.2":
+  version "7.0.2"
+  resolved "https://registry.yarnpkg.com/@graphql-codegen/typescript/-/typescript-7.0.2.tgz#cbbc700c851434312b2749cf65de1c543e37d5a4"
+  integrity sha512-UqVMqwqp/J0O4BYi7BSd0MM6/vA+R7GUsgq8oXgMUqBhLkniQLnIDaWOnKEw9HXr3LlvSsyETNpceVii8S0aoQ==
+  dependencies:
+    "@graphql-codegen/plugin-helpers" "^8.0.0"
+    "@graphql-codegen/schema-ast" "^7.0.0"
+    "@graphql-codegen/visitor-plugin-common" "^8.0.5"
+    auto-bind "^5.0.0"
+    tslib "~2.8.0"
+
+"@graphql-codegen/typescript@^7.0.1":
   version "7.0.1"
   resolved "https://registry.yarnpkg.com/@graphql-codegen/typescript/-/typescript-7.0.1.tgz#0c5ccfde68b31e2ea0cad87b3b08dddc34db1cb8"
   integrity sha512-e0e2H+RSpA/UVl3GYYeJQoFwlXO0WGudLZ3AqvVXK9711vmkxc16g+CfHRb+3odtDSZHkIOMwvxVbioJJnzY/w==
@@ -866,6 +888,22 @@
   version "8.0.4"
   resolved "https://registry.yarnpkg.com/@graphql-codegen/visitor-plugin-common/-/visitor-plugin-common-8.0.4.tgz#ded24e3d9feea1075bcf37e5d0c3406017e2c60a"
   integrity sha512-rscRNqf9c2IPbQzabnZxAoYkMZ+wLw6ddBub2D6OqFYILXwxl2lGMZmbY2CQpUssXa08rh09yh4yTTyXmcjIPA==
+  dependencies:
+    "@graphql-codegen/plugin-helpers" "^8.0.0"
+    "@graphql-tools/optimize" "^3.0.0"
+    "@graphql-tools/relay-operation-optimizer" "^8.0.2"
+    "@graphql-tools/utils" "^13.0.2"
+    auto-bind "^5.0.0"
+    change-case-all "^2.1.0"
+    dependency-graph "^1.0.0"
+    graphql-tag "^2.12.7"
+    parse-filepath "^1.0.2"
+    tslib "^2.8.0"
+
+"@graphql-codegen/visitor-plugin-common@^8.0.5":
+  version "8.0.5"
+  resolved "https://registry.yarnpkg.com/@graphql-codegen/visitor-plugin-common/-/visitor-plugin-common-8.0.5.tgz#1f41c69e80104f19ec623b524cddeb9c252b8bec"
+  integrity sha512-d30afqFrIdlnMBuWWQWPVAzOkN4lBRmsDtxTUV3jJ2WCOQ0UjtVf9Dt4mdFke5mFHmd5+vhTbw9YVa0BE9BktQ==
   dependencies:
     "@graphql-codegen/plugin-helpers" "^8.0.0"
     "@graphql-tools/optimize" "^3.0.0"
@@ -2123,35 +2161,35 @@
     estraverse "^5.3.0"
     picomatch "^4.0.3"
 
-"@turbo/darwin-64@2.11.14":
-  version "2.11.14"
-  resolved "https://registry.yarnpkg.com/@turbo/darwin-64/-/darwin-64-2.11.14.tgz#b5ca84e2ba8cb66932eca550b7ab333968839bd2"
-  integrity sha512-ti7YYdhZf2RemBVwDAl1fp3GfpnmSX/mT6tfMzAroFhg6r/b4fB+bTUGLCH8sHDe4Bg2uy91mM4ASsrc84NDRg==
+"@turbo/darwin-64@2.11.16":
+  version "2.11.16"
+  resolved "https://registry.yarnpkg.com/@turbo/darwin-64/-/darwin-64-2.11.16.tgz#1f33d9cf83e05047276fb3608d34b9dd970cf90b"
+  integrity sha512-aAr51BpWcjhMxKGZVvwW7pndXpG1VpZChdxmsCkx1s76QfppWn5Fk+KNdnkZcgssYZ16VtY6+9JAh6YSrZEPLg==
 
-"@turbo/darwin-arm64@2.11.14":
-  version "2.11.14"
-  resolved "https://registry.yarnpkg.com/@turbo/darwin-arm64/-/darwin-arm64-2.11.14.tgz#8b629aabc34a63005eb3c032c1b61e1b6e9b0fb7"
-  integrity sha512-4kT3JrXkyn9DHvBmwkFJBxN1uz83cXoHl/JSlwyi2QADpVhb63Wj8ItRFNssOQcIl5siU44EL0eiXz7JIBQrng==
+"@turbo/darwin-arm64@2.11.16":
+  version "2.11.16"
+  resolved "https://registry.yarnpkg.com/@turbo/darwin-arm64/-/darwin-arm64-2.11.16.tgz#d628d671f3d752f03e0199bca1ec43e40e62a9b0"
+  integrity sha512-tLBvoJGvPmO+nTzmJJo+UENn1n376IngVZYHekygs8cgeVr9cKlDeGAwY+Q8vUbs7LRamO/BETa/VwWe7BWO6Q==
 
-"@turbo/linux-64@2.11.14":
-  version "2.11.14"
-  resolved "https://registry.yarnpkg.com/@turbo/linux-64/-/linux-64-2.11.14.tgz#19f99618da54cca23780999e444706a45b60f1ac"
-  integrity sha512-AqmDeAQy8w4ABe4PQ9letFbE6OW/2VZu+O6yG9mxTPoXtc4kMR3sG6k4oJnzrt01bc7S5csVgxL80zqbp8NMOA==
+"@turbo/linux-64@2.11.16":
+  version "2.11.16"
+  resolved "https://registry.yarnpkg.com/@turbo/linux-64/-/linux-64-2.11.16.tgz#551d239ed9a950121c6440ff52682a4d30863f45"
+  integrity sha512-i/zM+F63oz669vC7QkpINstE+L/7QiQEImMUBWV6QEcVvjeSr7ZEQmM0o0pW13JYglyc321nEHLRNHj0FGW4nQ==
 
-"@turbo/linux-arm64@2.11.14":
-  version "2.11.14"
-  resolved "https://registry.yarnpkg.com/@turbo/linux-arm64/-/linux-arm64-2.11.14.tgz#fc6743c1e99c469dc6d987c07df710cc102e56d5"
-  integrity sha512-iOWbqKASlqtE0hvOAgvdxZkAeC/oeZIzkGNpwjXFHZh+VpGo83PkB5e+LHY04f0/0xxOfCTD75fQ4QCKjGk6Mw==
+"@turbo/linux-arm64@2.11.16":
+  version "2.11.16"
+  resolved "https://registry.yarnpkg.com/@turbo/linux-arm64/-/linux-arm64-2.11.16.tgz#6cc7884fd188d628a73eb86425845543511a237c"
+  integrity sha512-1dvIrhaHQXxqF4+b7kJ6F+3vul9VlzpveZVvZS/1SA5b6iDsSa1kbpgCdDw3KoYLK0x6MssxzevpEMIvnmsNlQ==
 
-"@turbo/windows-64@2.11.14":
-  version "2.11.14"
-  resolved "https://registry.yarnpkg.com/@turbo/windows-64/-/windows-64-2.11.14.tgz#3778e12d6477b65d6c830031f71d562711b22888"
-  integrity sha512-Yg1b0RZLzcahJiaJKkYdPkFzZjrNBoffe+3moSXsXlHQQD5SW7hrn6xLhwtRdUCjK3wmQbaM9Dt/vKoNun2O5Q==
+"@turbo/windows-64@2.11.16":
+  version "2.11.16"
+  resolved "https://registry.yarnpkg.com/@turbo/windows-64/-/windows-64-2.11.16.tgz#dccba81554d4263f7fb9c66e0e17dcd50095bce3"
+  integrity sha512-6AA1QU64VK9lrs02s7KjR2NhzKZorpuFMKPFV/VkOY+O0aQ8jplQ0zT3TO2AlDAllZohn6cyu26xrPnT5Eid4A==
 
-"@turbo/windows-arm64@2.11.14":
-  version "2.11.14"
-  resolved "https://registry.yarnpkg.com/@turbo/windows-arm64/-/windows-arm64-2.11.14.tgz#d5c3778ab34f0f631ad9908d48c16cb374c66b38"
-  integrity sha512-jPN+YTn5XkP7OY8Wh2qhdbF4XuBCFjIJDAwse2Vp3hHVCxGnosnKYr4bf7Mm1qECxWdeipFObb9WMhA3fvhEAA==
+"@turbo/windows-arm64@2.11.16":
+  version "2.11.16"
+  resolved "https://registry.yarnpkg.com/@turbo/windows-arm64/-/windows-arm64-2.11.16.tgz#2d19a9d31d89c9f485350fc023adcf4e5d581ae1"
+  integrity sha512-YVaD0/pmFWUXy/CrgI35vASCRpyIAJmvyY7oZ/nXJYtYSFmfrZWErofckpnMaTgJMSAgV1oJr+Pv6/0izMKpeA==
 
 "@types/convert-source-map@^2.0.0":
   version "2.0.3"
@@ -4449,10 +4487,10 @@ help-me@^5.0.0:
   resolved "https://registry.yarnpkg.com/help-me/-/help-me-5.0.0.tgz#b1ebe63b967b74060027c2ac61f9be12d354a6f6"
   integrity sha512-7xgomUX6ADmcYzFik0HzAxh/73YlKR9bmFzf51CZwR+b6YtzU2m0u49hQCqV6SvlqIqsaxovfwdvbnsw3b/zpg==
 
-highlight.js@11.12.0:
-  version "11.12.0"
-  resolved "https://registry.yarnpkg.com/highlight.js/-/highlight.js-11.12.0.tgz#470d918fd556a76debc40fe5e4b540b6b9cb9890"
-  integrity sha512-nbfWpyRMcMrPMmDwJB+dhX/eiaPKtc2RB+0QZskqJ3WjRA/FDS0e9hZrx8EC/lbEv8gXy98FcDbNa/dspAaJMg==
+highlight.js@11.13.0:
+  version "11.13.0"
+  resolved "https://registry.yarnpkg.com/highlight.js/-/highlight.js-11.13.0.tgz#f79d6c17aa766f84c6c5d972b5efd1ca4231b906"
+  integrity sha512-eyn4tCkC3kKevzvqd8cCxa2q32BRvWj9unB3+4X+2O1JYYuet+bOcKi5eSmnj/T4efffovvinVoYZa0qO/PgQw==
 
 hookable@^5.5.3:
   version "5.5.3"
@@ -5393,7 +5431,7 @@ ms@^2.1.1, ms@^2.1.3:
   resolved "https://registry.yarnpkg.com/ms/-/ms-2.1.3.tgz#574c8138ce1d2b5861f0b44579dbadd60c6615b2"
   integrity sha512-6FlzubTLZG3J2a/NVCAleEhjzq5oxgHyaCU9yYXvcLsvoVaHJq/s5xXI6/XXP6tz7R9xAOtHnSO/tXtF3WRTlA==
 
-muggle-string@^1.0.4:
+muggle-string@^1.0.4, muggle-string@^1.0.6:
   version "1.0.6"
   resolved "https://registry.yarnpkg.com/muggle-string/-/muggle-string-1.0.6.tgz#0e2fec9edf4a67061ddb501b7c9941a0fbb17e9d"
   integrity sha512-kB/+YLCZXJP3ippQ1c3NG376og/Qz+pfojyYHKFQYf+2b43HJwGDy9tEY3HQfeAcrwqiuYg/Oe1ICQeNSviDTw==
@@ -7098,17 +7136,17 @@ tsscmp@1.0.6:
   resolved "https://registry.yarnpkg.com/tsscmp/-/tsscmp-1.0.6.tgz#85b99583ac3589ec4bfef825b5000aa911d605eb"
   integrity sha512-LxhtAkPDTkVCMQjt2h6eBVY28KCjikZqZfMcC15YBeNjkgUpdCfBu5HoiOTDu86v6smE8yOjyEktJ8hlbANHQA==
 
-turbo@2.11.14:
-  version "2.11.14"
-  resolved "https://registry.yarnpkg.com/turbo/-/turbo-2.11.14.tgz#71c3568397531d860e3b2cbf3c7853238f145a94"
-  integrity sha512-Gbr1JioMrSQDTDOsDiyTslb5SHtmsoG51U9N10umeX/in6wvQL0Ph978WyMR1e4nc6L9j/xPFLdq/wMJRuEHbw==
+turbo@2.11.16:
+  version "2.11.16"
+  resolved "https://registry.yarnpkg.com/turbo/-/turbo-2.11.16.tgz#82dedbc9611588690f849813f4d511d79c222f05"
+  integrity sha512-Ut0tuEUux6VniivDtLdxKN/qWNZGck/kVId1niAco5XXt4xJjeUMJ1OubOEf5ueBOGenTy4l/yBB1QBvZZpBsQ==
   optionalDependencies:
-    "@turbo/darwin-64" "2.11.14"
-    "@turbo/darwin-arm64" "2.11.14"
-    "@turbo/linux-64" "2.11.14"
-    "@turbo/linux-arm64" "2.11.14"
-    "@turbo/windows-64" "2.11.14"
-    "@turbo/windows-arm64" "2.11.14"
+    "@turbo/darwin-64" "2.11.16"
+    "@turbo/darwin-arm64" "2.11.16"
+    "@turbo/linux-64" "2.11.16"
+    "@turbo/linux-arm64" "2.11.16"
+    "@turbo/windows-64" "2.11.16"
+    "@turbo/windows-arm64" "2.11.16"
 
 type-fest@^4.6.0:
   version "4.41.0"
@@ -7478,7 +7516,29 @@ vue-eslint-parser@^10.4.1:
     esquery "^1.6.0"
     semver "^7.6.3"
 
-vue-router@5.6.1, vue-router@^5.5.3:
+vue-router@5.7.1:
+  version "5.7.1"
+  resolved "https://registry.yarnpkg.com/vue-router/-/vue-router-5.7.1.tgz#d11b7269eea731fb3d503692669a01e94697a5b3"
+  integrity sha512-D1kuSYLISxtBVeS+DZUqImvmuNHJdzI8vUCvfbKb5OhzHxmthYyM8ETDTMoHNhKUukUuNlY14nezAsJcDRAnyA==
+  dependencies:
+    "@vue-macros/common" "^3.1.4"
+    "@vue/devtools-api" "^8.2.1"
+    ast-walker-scope "^0.10.0"
+    chokidar "^6.0.0"
+    confbox "^0.3.2"
+    local-pkg "^2.0.0"
+    magic-string "^1.4.5"
+    mlly "^1.8.2"
+    muggle-string "^1.0.6"
+    nostics "^1.4.0"
+    pathe "^2.0.3"
+    picomatch "^4.0.7"
+    scule "^1.3.0"
+    tinyglobby "^0.2.17"
+    unplugin "^3.7.0"
+    unplugin-utils "^0.3.2"
+
+vue-router@^5.5.3:
   version "5.6.1"
   resolved "https://registry.yarnpkg.com/vue-router/-/vue-router-5.6.1.tgz#c6483c2e4bd01dd67391c7afef09203704c6ed23"
   integrity sha512-CgcxR/XBuqaDKwu0QnSEzosjPq7hbLXVhov5SD8CHmnh6NYjJRHuWFOfJhZvB6XCc7NGYl6sttHRxai+VUJ30g==
