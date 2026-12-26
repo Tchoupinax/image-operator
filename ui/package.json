@@ -20,8 +20,8 @@
     "nuxt": "4.7.1",
     "pino": "10.4.0",
     "timeago.js": "4.3.1",
-    "vue": "3.5.47",
-    "vue-router": "5.7.1"
+    "vue": "3.5.48",
+    "vue-router": "5.7.6"
   },
   "devDependencies": {
     "@graphql-codegen/cli": "8.0.0",
